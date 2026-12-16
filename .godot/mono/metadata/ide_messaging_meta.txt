@@ -1,0 +1,2 @@
+﻿62410
+C:/Users/Ayan/Documents/Godot things/Godot net version/Godot_v4.7.2-stable_mono_win64/Godot_v4.7.2-stable_mono_win64.exe
