@@ -6,4 +6,3 @@
 script = ExtResource("1_vfehe")
 
 [node name="music" type="AudioStreamPlayer2D" parent="." unique_id=460758120]
-bus = &"music"

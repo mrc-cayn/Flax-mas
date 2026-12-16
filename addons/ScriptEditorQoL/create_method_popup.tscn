@@ -1,6 +1,6 @@
-[gd_scene load_steps=4 format=3 uid="uid://dlnf1rsvok04a"]
+[gd_scene format=3 uid="uid://dlnf1rsvok04a"]
 
-[ext_resource type="Script" path="res://addons/ScriptEditorQoL/create_method_popup.gd" id="1_d5t28"]
+[ext_resource type="Script" uid="uid://beso2r7uf5obh" path="res://addons/ScriptEditorQoL/create_method_popup.gd" id="1_d5t28"]
 
 [sub_resource type="InputEventKey" id="InputEventKey_1w1np"]
 device = -1
@@ -9,13 +9,14 @@ keycode = 4194305
 [sub_resource type="Shortcut" id="Shortcut_7ei5i"]
 events = [SubResource("InputEventKey_1w1np")]
 
-[node name="CreateMethodPopup" type="PopupPanel"]
+[node name="CreateMethodPopup" type="PopupPanel" unique_id=122277152]
+oversampling_override = 1.0
 initial_position = 5
 size = Vector2i(886, 200)
 visible = true
 script = ExtResource("1_d5t28")
 
-[node name="Vertical_align" type="VBoxContainer" parent="."]
+[node name="Vertical_align" type="VBoxContainer" parent="." unique_id=940422619]
 anchors_preset = 15
 anchor_right = 1.0
 anchor_bottom = 1.0
@@ -28,61 +29,61 @@ grow_vertical = 2
 theme_override_constants/separation = 25
 alignment = 1
 
-[node name="CreateMethodTitle" type="Label" parent="Vertical_align"]
+[node name="CreateMethodTitle" type="Label" parent="Vertical_align" unique_id=59568120]
 layout_mode = 2
 text = "Create new method:"
 horizontal_alignment = 1
 
-[node name="func_name" type="HBoxContainer" parent="Vertical_align"]
+[node name="func_name" type="HBoxContainer" parent="Vertical_align" unique_id=1145180780]
 layout_mode = 2
 alignment = 1
 
-[node name="func" type="Label" parent="Vertical_align/func_name"]
+[node name="func" type="Label" parent="Vertical_align/func_name" unique_id=791811232]
 layout_mode = 2
 text = "func "
 
-[node name="method_name" type="LineEdit" parent="Vertical_align/func_name"]
+[node name="method_name" type="LineEdit" parent="Vertical_align/func_name" unique_id=757099906]
 custom_minimum_size = Vector2(200, 0)
 layout_mode = 2
 placeholder_text = "method_name"
 alignment = 1
 
-[node name="open" type="Label" parent="Vertical_align/func_name"]
+[node name="open" type="Label" parent="Vertical_align/func_name" unique_id=693086360]
 layout_mode = 2
 text = "("
 
-[node name="param" type="LineEdit" parent="Vertical_align/func_name"]
+[node name="param" type="LineEdit" parent="Vertical_align/func_name" unique_id=1454485201]
 custom_minimum_size = Vector2(300, 0)
 layout_mode = 2
 placeholder_text = "parameters_optional"
 alignment = 1
 
-[node name="close" type="Label" parent="Vertical_align/func_name"]
+[node name="close" type="Label" parent="Vertical_align/func_name" unique_id=1905600270]
 layout_mode = 2
 text = ") -> "
 
-[node name="return_type" type="LineEdit" parent="Vertical_align/func_name"]
+[node name="return_type" type="LineEdit" parent="Vertical_align/func_name" unique_id=1513400427]
 custom_minimum_size = Vector2(100, 0)
 layout_mode = 2
 placeholder_text = "void"
 alignment = 1
 
-[node name="end" type="Label" parent="Vertical_align/func_name"]
+[node name="end" type="Label" parent="Vertical_align/func_name" unique_id=937310560]
 layout_mode = 2
 text = ":"
 
-[node name="Buttons" type="HBoxContainer" parent="Vertical_align"]
+[node name="Buttons" type="HBoxContainer" parent="Vertical_align" unique_id=1580628930]
 layout_mode = 2
 theme_override_constants/separation = 50
 alignment = 1
 
-[node name="Create" type="Button" parent="Vertical_align/Buttons"]
+[node name="Create" type="Button" parent="Vertical_align/Buttons" unique_id=403503425]
 custom_minimum_size = Vector2(200, 0)
 layout_mode = 2
 size_flags_horizontal = 4
 text = "Create"
 
-[node name="Cancel" type="Button" parent="Vertical_align/Buttons"]
+[node name="Cancel" type="Button" parent="Vertical_align/Buttons" unique_id=975008723]
 custom_minimum_size = Vector2(200, 0)
 layout_mode = 2
 size_flags_horizontal = 4
