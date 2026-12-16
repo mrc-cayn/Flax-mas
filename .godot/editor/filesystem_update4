@@ -1,0 +1,9 @@
+res://managers/Scene/scene_manager.tscn
+res://Resources/themes/GameTheme.tres
+res://Resources/themes/small_game_theme.tres
+res://Scenes/template/UI/button_to.tscn
+res://globals/global.gd
+res://default_bus_layout.tres
+res://managers/Audio/audio.tscn
+res://managers/Audio/audio.gd
+res://main.tscn
